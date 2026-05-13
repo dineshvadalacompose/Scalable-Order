@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (never commit this)
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
